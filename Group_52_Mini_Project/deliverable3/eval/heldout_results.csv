@@ -1,0 +1,21 @@
+ingredient,hit@1,hit@5,precision@5,random_hit@5,n_valid_candidates,top5
+ground pork,True,True,0.6,0.2866666666666667,85,ground chicken; ground turkey; firm tofu; tofu; chicken thigh
+chicken,False,True,0.2,0.47,47,refried bean; black bean; hard-boiled egg; dry pinto bean; hardboiled egg
+ground chicken,True,True,0.4,0.4166666666666667,47,firm tofu; dry lentil; lentil; black-eyed pea; edamame
+pork tenderloin,False,True,0.2,0.18,85,chicken piece; chicken breast half; chicken wing; firm tofu; tofu
+sirloin steak,True,True,0.4,0.10333333333333333,198,pork tenderloin; pork chop; tilapia fillet; salmon fillet; chicken thigh
+beef stew meat,False,True,0.2,0.09666666666666666,198,pork chop; lamb; red kidney bean; kidney bean; split pea
+roast beef,False,False,0.0,0.08333333333333333,198,deli turkey; bratwurst; deli ham; solid white tuna; ham
+ground lamb,True,True,0.2,0.10666666666666667,193,chickpea; yellow split pea; ground pork; red snapper; garbanzo bean
+chicken wing,True,True,0.2,0.25333333333333335,47,firm tofu; red bean; tempeh; edamame; kidney bean
+half-and-half,True,True,1.0,1.0,5,almond milk; rice milk; coconut milk
+whipping cream,False,True,0.3333333333333333,1.0,5,rice milk; coconut milk; almond milk
+yogurt,True,True,0.6666666666666666,1.0,5,coconut milk; soymilk; almond milk
+skim milk,True,True,1.0,1.0,5,soymilk; rice milk; almond milk
+condensed milk,True,True,0.5,1.0,5,coconut milk; rice milk
+brown rice,True,True,0.4,0.12666666666666668,160,quinoa; barley; bulgar wheat; corn kernel; pearl barley
+basmati rice,True,True,0.4,0.13666666666666666,160,couscous; gram flour; semolina; quinoa; sweet corn
+long-grain rice,False,True,0.2,0.15666666666666668,160,quick-cooking grits; linguine; bow tie pasta; quinoa; biscuit
+prawn,False,False,0.0,0.07666666666666666,187,mussel; squid; scallop; pork; chicken thigh fillet
+chicken leg,False,False,0.0,0.2833333333333333,47,yellow split pea; red lentil; split pea; jumbo egg; soft tofu
+sweet butter,False,False,0.0,0.4033333333333333,29,shortening; crisco shortening; butter flavor shortening; oleo; coconut oil

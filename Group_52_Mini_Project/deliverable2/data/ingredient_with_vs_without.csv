@@ -1,0 +1,306 @@
+ingredient,recipes,median with,median without,ratio with / without
+applesauce,408,0.265,1.129,0.235
+wheat flour,718,0.281,1.135,0.247
+sweet potato,490,0.386,1.129,0.342
+apple,845,0.396,1.139,0.347
+vanilla ice cream,236,0.398,1.124,0.354
+vegetable broth,336,0.405,1.129,0.359
+apple juice,227,0.416,1.121,0.371
+date,215,0.42,1.121,0.375
+cranberry,551,0.44,1.127,0.39
+pumpkin,385,0.444,1.126,0.394
+pineapple juice,247,0.444,1.122,0.396
+peach,319,0.451,1.125,0.401
+bread flour,203,0.45,1.12,0.402
+ice cube,213,0.456,1.124,0.406
+cinnamon,2633,0.475,1.168,0.407
+blueberry,470,0.463,1.129,0.41
+banana,999,0.473,1.142,0.414
+vegetable stock,241,0.467,1.125,0.415
+rolled oat,358,0.481,1.123,0.428
+apricot,238,0.494,1.121,0.441
+cumin seed,263,0.495,1.121,0.442
+chickpea,244,0.507,1.124,0.451
+granny smith apple,244,0.508,1.122,0.453
+orange juice,1043,0.518,1.131,0.458
+baking powder,3804,0.55,1.178,0.467
+strawberry,761,0.535,1.133,0.472
+cauliflower,226,0.531,1.123,0.473
+orange,482,0.534,1.124,0.475
+ground cinnamon,1449,0.546,1.139,0.48
+walnut,1262,0.551,1.137,0.484
+raisin,946,0.555,1.131,0.491
+yeast,241,0.55,1.12,0.491
+pineapple,547,0.567,1.127,0.503
+raspberry,299,0.569,1.123,0.506
+green bean,444,0.576,1.124,0.513
+nutmeg,1380,0.583,1.137,0.513
+maple syrup,402,0.582,1.124,0.518
+orange zest,311,0.582,1.121,0.519
+mango,291,0.593,1.121,0.529
+baking soda,3140,0.62,1.154,0.537
+ground nutmeg,609,0.606,1.125,0.538
+sugar,9211,0.682,1.239,0.55
+white sugar,656,0.62,1.125,0.551
+coconut,559,0.631,1.125,0.561
+pecan,1277,0.647,1.134,0.571
+apple cider vinegar,249,0.644,1.12,0.575
+mint leaf,228,0.649,1.121,0.579
+clove,389,0.661,1.12,0.59
+cucumber,618,0.667,1.126,0.592
+nut,520,0.67,1.123,0.597
+almond,797,0.673,1.126,0.597
+honey,1863,0.684,1.133,0.604
+almond extract,415,0.679,1.122,0.605
+cornmeal,307,0.681,1.12,0.608
+whipped topping,258,0.685,1.121,0.611
+skim milk,386,0.687,1.124,0.612
+cream of tartar,259,0.69,1.12,0.616
+whipped cream,232,0.69,1.12,0.616
+brown rice,232,0.712,1.121,0.635
+asparagus,295,0.712,1.12,0.636
+vanilla,2929,0.733,1.15,0.638
+yogurt,709,0.727,1.124,0.647
+peanut butter,484,0.739,1.122,0.659
+sea salt,720,0.746,1.124,0.664
+vanilla extract,2415,0.76,1.144,0.665
+russet potato,214,0.745,1.12,0.665
+red potato,332,0.746,1.12,0.666
+allspice,353,0.751,1.119,0.671
+ground clove,506,0.753,1.12,0.672
+cake flour,211,0.754,1.12,0.673
+flaked coconut,320,0.765,1.12,0.683
+turmeric,340,0.769,1.12,0.687
+zucchini,939,0.777,1.128,0.689
+egg white,1178,0.789,1.128,0.699
+sesame seed,498,0.785,1.121,0.7
+buttermilk,875,0.793,1.124,0.706
+margarine,1118,0.797,1.127,0.707
+slivered almond,252,0.792,1.119,0.707
+cool whip,270,0.797,1.121,0.711
+corn syrup,429,0.797,1.121,0.711
+vinegar,634,0.809,1.123,0.721
+caster sugar,292,0.808,1.12,0.721
+brown sugar,4504,0.824,1.143,0.722
+icing sugar,256,0.813,1.119,0.726
+pure vanilla extract,333,0.817,1.12,0.729
+granulated sugar,1385,0.834,1.126,0.74
+active dry yeast,268,0.85,1.119,0.759
+mint,386,0.851,1.12,0.76
+cinnamon stick,307,0.853,1.119,0.762
+white wine vinegar,262,0.855,1.12,0.764
+lemon zest,492,0.867,1.12,0.774
+white vinegar,431,0.867,1.119,0.775
+water,8201,0.899,1.159,0.775
+dill weed,222,0.876,1.119,0.783
+canola oil,918,0.881,1.121,0.785
+condensed milk,484,0.884,1.12,0.789
+powdered sugar,1219,0.887,1.124,0.789
+coarse salt,205,0.886,1.119,0.792
+pine nut,325,0.9,1.12,0.803
+hard-boiled egg,244,0.908,1.119,0.811
+leek,376,0.908,1.12,0.811
+confectioner sugar,413,0.913,1.119,0.815
+lemon juice,3745,0.937,1.133,0.827
+cabbage,395,0.93,1.119,0.831
+cider vinegar,498,0.931,1.12,0.832
+dark brown sugar,394,0.936,1.119,0.836
+red onion,1474,0.941,1.124,0.837
+balsamic vinegar,700,0.938,1.12,0.837
+eggplant,304,0.94,1.12,0.84
+corn kernel,230,0.943,1.119,0.843
+avocado,606,0.955,1.121,0.852
+red wine vinegar,679,0.961,1.12,0.858
+cocoa,513,0.966,1.12,0.862
+lime juice,1121,0.983,1.121,0.877
+broccoli floret,267,0.986,1.119,0.881
+black bean,594,0.993,1.12,0.887
+rice vinegar,279,0.996,1.119,0.89
+coconut milk,444,1.004,1.119,0.897
+hot water,385,1.017,1.119,0.909
+salt,17580,1.053,1.152,0.914
+artichoke heart,201,1.03,1.119,0.92
+dill,512,1.044,1.119,0.933
+molasses,454,1.047,1.119,0.936
+heavy whipping cream,264,1.049,1.119,0.938
+all-purpose flour,3880,1.055,1.122,0.94
+egg yolk,1033,1.06,1.12,0.947
+egg,10984,1.073,1.131,0.948
+ground ginger,750,1.063,1.119,0.95
+whipping cream,681,1.078,1.119,0.964
+shortening,652,1.086,1.119,0.971
+carrot,2988,1.088,1.12,0.971
+curry powder,572,1.091,1.119,0.975
+cream,601,1.106,1.119,0.989
+ground allspice,241,1.108,1.119,0.99
+oil,1946,1.116,1.118,0.997
+potato,1597,1.134,1.118,1.014
+corn,615,1.135,1.118,1.015
+cilantro,1675,1.144,1.118,1.023
+milk,6047,1.144,1.113,1.028
+kalamata olive,218,1.151,1.118,1.03
+brandy,215,1.152,1.118,1.03
+spinach,921,1.152,1.118,1.03
+butter,13227,1.144,1.109,1.032
+evaporated milk,554,1.166,1.118,1.043
+spring onion,209,1.179,1.118,1.054
+cooking spray,441,1.183,1.117,1.059
+cocoa powder,568,1.183,1.117,1.059
+olive oil,8023,1.173,1.104,1.062
+mayonnaise,1942,1.188,1.115,1.066
+broccoli,491,1.192,1.117,1.068
+lime,719,1.194,1.118,1.068
+lemon,1548,1.195,1.116,1.071
+flour,5832,1.19,1.109,1.073
+jalapeno,448,1.2,1.117,1.074
+peanut,341,1.201,1.118,1.074
+sesame oil,652,1.21,1.116,1.084
+chocolate chip,471,1.223,1.117,1.095
+ginger,1588,1.223,1.115,1.097
+low sodium chicken broth,278,1.234,1.118,1.104
+jalapeno pepper,487,1.233,1.117,1.104
+red bell pepper,1126,1.238,1.115,1.11
+sweet onion,331,1.257,1.117,1.125
+baby spinach,201,1.264,1.118,1.13
+chicken stock,897,1.263,1.115,1.133
+chive,664,1.277,1.116,1.145
+ground pepper,788,1.288,1.116,1.154
+plum tomato,309,1.291,1.118,1.155
+water chestnut,212,1.292,1.116,1.157
+feta cheese,429,1.293,1.117,1.157
+scallion,816,1.299,1.114,1.165
+celery,2084,1.294,1.107,1.169
+red pepper,850,1.306,1.114,1.172
+roma tomato,231,1.311,1.118,1.173
+heavy cream,1211,1.318,1.112,1.185
+celery rib,581,1.323,1.116,1.185
+sage,403,1.326,1.116,1.188
+gingerroot,388,1.329,1.116,1.191
+basil leaf,541,1.337,1.114,1.2
+tarragon,267,1.353,1.117,1.211
+half-and-half,490,1.351,1.115,1.211
+pea,515,1.353,1.115,1.214
+graham cracker crumb,233,1.361,1.116,1.219
+flat leaf parsley,253,1.367,1.117,1.223
+ground coriander,367,1.384,1.117,1.239
+green onion,2293,1.37,1.1,1.246
+coriander,357,1.391,1.116,1.246
+cornstarch,1598,1.381,1.108,1.247
+sun-dried tomato,220,1.4,1.117,1.254
+bread,395,1.402,1.116,1.256
+chicken broth,1768,1.385,1.101,1.258
+hot pepper sauce,209,1.409,1.116,1.262
+sour cream,2624,1.393,1.099,1.268
+pinto bean,210,1.418,1.116,1.271
+cayenne,383,1.421,1.116,1.273
+vegetable oil,2880,1.404,1.1,1.276
+cilantro leaf,215,1.428,1.117,1.279
+kosher salt,1242,1.422,1.111,1.279
+blue cheese,214,1.462,1.117,1.309
+olive,231,1.471,1.117,1.317
+marjoram,206,1.474,1.117,1.32
+salt pepper,379,1.473,1.116,1.32
+pasta,259,1.481,1.116,1.328
+cumin,867,1.482,1.112,1.333
+basil,1776,1.473,1.104,1.335
+white pepper,504,1.49,1.114,1.338
+semi-sweet chocolate chip,603,1.496,1.114,1.343
+ground black pepper,2126,1.498,1.099,1.363
+rosemary,858,1.52,1.112,1.367
+salt and pepper,2877,1.494,1.093,1.367
+cherry tomato,395,1.534,1.114,1.377
+cream cheese,2317,1.5,1.087,1.38
+black olive,420,1.554,1.114,1.395
+white onion,349,1.574,1.115,1.412
+shallot,920,1.572,1.111,1.415
+red pepper flake,1080,1.571,1.107,1.42
+black pepper,2636,1.55,1.089,1.423
+ground cumin,1165,1.578,1.107,1.425
+thyme,1717,1.572,1.102,1.426
+dijon mustard,1066,1.586,1.107,1.434
+green chili,643,1.604,1.109,1.446
+peanut oil,317,1.615,1.115,1.448
+garlic clove,7813,1.511,1.043,1.449
+ground turkey,268,1.612,1.111,1.451
+parmesan cheese,2904,1.58,1.078,1.465
+parsley,3137,1.592,1.085,1.467
+caper,336,1.643,1.114,1.475
+white bread,208,1.655,1.115,1.484
+yellow onion,674,1.65,1.111,1.484
+salt ground black pepper,528,1.66,1.115,1.489
+onion powder,655,1.682,1.112,1.513
+bacon,1487,1.667,1.096,1.521
+bell pepper,486,1.699,1.112,1.528
+soy sauce,1868,1.68,1.091,1.539
+tomato,3996,1.654,1.072,1.543
+ham,570,1.716,1.104,1.553
+lettuce,282,1.735,1.115,1.556
+green bell pepper,832,1.728,1.106,1.563
+parsley flake,209,1.747,1.116,1.566
+garlic,3333,1.701,1.076,1.581
+dry mustard,518,1.768,1.111,1.591
+cayenne pepper,1244,1.757,1.101,1.596
+hot sauce,429,1.782,1.111,1.604
+pepper,4430,1.694,1.054,1.606
+fish sauce,283,1.791,1.113,1.608
+dry sherry,251,1.8,1.115,1.615
+cheese,624,1.782,1.103,1.616
+salsa,455,1.798,1.109,1.621
+spaghetti,241,1.809,1.114,1.623
+cooking oil,267,1.821,1.115,1.633
+tabasco sauce,424,1.824,1.113,1.639
+semisweet chocolate,211,1.833,1.114,1.645
+rice,721,1.827,1.105,1.653
+sherry wine,203,1.846,1.115,1.655
+paprika,1491,1.813,1.094,1.657
+garlic salt,473,1.843,1.111,1.658
+mustard,302,1.858,1.115,1.665
+chocolate,257,1.858,1.115,1.667
+garlic powder,2047,1.842,1.084,1.699
+mushroom,1844,1.871,1.08,1.733
+chicken breast half,445,1.92,1.099,1.747
+flour tortilla,382,1.937,1.108,1.748
+oregano,1988,1.929,1.083,1.781
+prepared mustard,232,1.993,1.115,1.787
+green pepper,1055,1.97,1.097,1.795
+sharp cheddar cheese,490,1.995,1.106,1.804
+seasoning salt,373,2.021,1.112,1.818
+onion,10058,1.732,0.952,1.819
+cheddar cheese,2011,1.936,1.064,1.82
+cottage cheese,249,2.027,1.112,1.822
+italian seasoning,471,2.033,1.11,1.832
+chicken breast,2281,1.895,1.03,1.841
+chili,207,2.081,1.115,1.866
+chicken thigh,337,2.07,1.103,1.876
+bay leaf,1215,2.072,1.099,1.885
+swiss cheese,421,2.11,1.108,1.905
+cream of chicken soup,381,2.113,1.105,1.912
+dry white wine,667,2.111,1.102,1.916
+beer,268,2.137,1.114,1.919
+chicken,1075,2.106,1.08,1.95
+monterey jack cheese,481,2.174,1.104,1.97
+white wine,569,2.184,1.104,1.978
+chili powder,1507,2.161,1.089,1.985
+breadcrumb,844,2.265,1.099,2.06
+salmon fillet,259,2.292,1.107,2.07
+elbow macaroni,215,2.318,1.112,2.084
+corn tortilla,261,2.33,1.111,2.097
+chili sauce,209,2.412,1.113,2.167
+kidney bean,315,2.463,1.113,2.213
+egg noodle,210,2.486,1.113,2.234
+pork chop,275,2.487,1.104,2.252
+ricotta cheese,403,2.53,1.105,2.29
+cream of mushroom soup,477,2.561,1.101,2.326
+mozzarella cheese,1040,2.542,1.08,2.354
+tomato paste,881,2.868,1.098,2.611
+worcestershire sauce,1535,2.876,1.078,2.669
+velveeta cheese,228,3.044,1.11,2.742
+barbecue sauce,308,3.142,1.108,2.836
+ketchup,771,3.379,1.096,3.081
+shrimp,836,3.836,1.078,3.558
+ground pork,227,4.774,1.111,4.299
+red wine,322,4.829,1.111,4.346
+tomato sauce,958,5.339,1.085,4.921
+beef broth,461,8.293,1.103,7.519
+beef,202,11.592,1.108,10.458
+ground beef,1929,11.46,1.021,11.228

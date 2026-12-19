@@ -1,0 +1,55 @@
+{
+  "A_same_class": {
+    "ingredients": 1446,
+    "top10_same_functional_class": 0.466,
+    "top10_same_ontology_group": 0.473,
+    "top10_same_ontology_category": 0.325,
+    "chance_same_class_random_ingredient": 0.147,
+    "top1_same_functional_class": 0.595,
+    "after_filter_same_class": 1.0
+  },
+  "B_coverage": {
+    "common_ingredients_with_class": 1447,
+    "with_a_lower_carbon_candidate_in_class": 583,
+    "with_at_least_one_valid_suggestion": 518,
+    "share": 0.889,
+    "mean_valid_substitutes_per_ingredient_top10": 6.89
+  },
+  "C_per_kg": {
+    "mean_kg_co2e_saved_per_kg_top1": 10.39,
+    "median_top1": 2.17,
+    "mean_all_suggestions": 14.47
+  },
+  "C_in_recipes": {
+    "recipes_total": 46179,
+    "recipes_with_a_swap": 42318,
+    "swap_lines": 103798,
+    "mean_saved_per_swap_kg": 3.203,
+    "median_saved_per_swap_kg": 0.288,
+    "mean_saved_per_swap_kg_for_lines_over_50g": 4.022,
+    "single_best_swap_mean_kg": 7.36,
+    "single_best_swap_mean_pct": 31.4,
+    "single_best_swap_median_pct": 22.9,
+    "all_top1_swaps_mean_kg": 7.857,
+    "all_top1_swaps_mean_pct": 37.4,
+    "all_top1_swaps_median_pct": 32.3,
+    "mean_recipe_footprint_kg_of_those_recipes": 14.22
+  },
+  "D_gold_tuning_set": {
+    "pairs": 26,
+    "not_in_vocabulary": 0,
+    "hit@1": 0.692,
+    "hit@5": 1.0,
+    "precision@5": 0.382,
+    "random_hit@5": 0.392,
+    "note": "also used to choose the embedding settings, so optimistic"
+  },
+  "D_heldout": {
+    "pairs": 20,
+    "not_in_vocabulary": 0,
+    "hit@1": 0.55,
+    "hit@5": 0.8,
+    "precision@5": 0.345,
+    "random_hit@5": 0.409
+  }
+}

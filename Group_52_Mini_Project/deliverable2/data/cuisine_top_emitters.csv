@@ -1,0 +1,79 @@
+cuisine,ingredient,share of cuisine emissions (%)
+african,beef,9.2
+african,ground beef,5.7
+african,lamb,4.8
+american,ground beef,20.2
+american,hamburger bun,3.8
+american,chuck roast,3.2
+asian,beef,7.4
+asian,ground beef,6.1
+asian,shrimp,5.6
+australian,ground beef,10.3
+australian,king prawn,4.2
+australian,prawn,4.2
+cajun,shrimp,26.9
+cajun,ground beef,8.6
+cajun,beef burger,6.3
+canadian,ground beef,18.7
+canadian,flank steak,4.1
+canadian,beef roast,3.8
+caribbean,ground beef,13.9
+caribbean,beef eye round,10.7
+caribbean,shrimp,7.5
+chinese,beef,8.1
+chinese,shrimp,7.7
+chinese,chicken breast,6.8
+creole,shrimp,20.6
+creole,ground beef,8.4
+creole,chuck roast,7.5
+european,ground beef,11.0
+european,beef brisket,6.2
+european,beef,4.3
+french,beef,8.9
+french,beef short rib,5.3
+french,beef chuck,4.4
+german,ground beef,11.1
+german,chuck roast,10.0
+german,beef,6.2
+greek,ground beef,17.4
+greek,leg of lamb,8.1
+greek,beef,5.6
+indian,ground beef,7.3
+indian,chicken breast,5.7
+indian,chicken,5.5
+irish,corned beef brisket,19.3
+irish,corned beef,11.2
+irish,sirloin tip roast,8.3
+italian,ground beef,25.7
+italian,mozzarella cheese,4.9
+italian,shrimp,3.6
+japanese,beef roast,15.1
+japanese,beef tenderloin,6.7
+japanese,chicken wing,5.0
+mexican,ground beef,29.0
+mexican,beef,2.9
+mexican,cheddar cheese,2.8
+middle-eastern,ground beef,24.6
+middle-eastern,lamb,9.8
+middle-eastern,beef brisket,6.5
+moroccan,ground beef,10.4
+moroccan,stewing beef,7.3
+moroccan,stew beef chunk,6.6
+north-american,ground beef,21.9
+north-american,beef chuck roast,2.6
+north-american,chuck roast,2.3
+scandinavian,meatball,14.9
+scandinavian,ground beef,13.4
+scandinavian,veal,8.3
+south-american,ground beef,12.4
+south-american,beef tenderloin,9.1
+south-american,hamburger bun,6.0
+southern-united-states,ground beef,12.7
+southern-united-states,shrimp,4.3
+southern-united-states,round steak,3.7
+spanish,shrimp,11.6
+spanish,ground beef,7.7
+spanish,beef,7.7
+thai,shrimp,17.1
+thai,chicken breast,7.3
+thai,flank steak,7.2

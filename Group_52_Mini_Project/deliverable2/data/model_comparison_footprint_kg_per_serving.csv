@@ -1,0 +1,5 @@
+,MAE,median AE,RMSE,R2 (kg),R2 (log),Spearman,within x1.5
+Median baseline,2.626,0.888,6.593,-0.093,-0.058,,0.201
+Ridge - ingredients,1.984,0.673,5.457,0.251,0.485,0.656,0.327
+Ridge - ingredients + categories,1.936,0.558,6.215,0.028,0.59,0.744,0.37
+Gradient boosting,1.68,0.524,4.841,0.411,0.624,0.76,0.401

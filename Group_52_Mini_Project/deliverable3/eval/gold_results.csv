@@ -1,0 +1,27 @@
+ingredient,hit@1,hit@5,precision@5,random_hit@5,n_valid_candidates,top5
+ground beef,True,True,0.4,0.15666666666666668,198,ground turkey; kidney bean; ranch style bean; red kidney bean; ground sausage
+beef,True,True,0.2,0.15333333333333332,198,pork; lamb; ground pork; leg of lamb; lamb chop
+steak,True,True,0.4,0.09666666666666666,198,pork tenderloin; lamb chop; pork loin chop; pork chop; leg of lamb
+lamb,True,True,0.2,0.06666666666666667,193,chickpea; garbanzo bean; red lentil; chicken leg; ham bone
+bacon,False,True,0.2,0.18666666666666668,85,lima bean; baked bean; butter bean; turkey bacon; hard-boiled egg
+pork chop,False,True,0.4,0.15333333333333332,85,chicken breast half; chicken breast; roasting chicken; firm tofu; ranch style bean
+sausage,False,True,0.2,0.31333333333333335,85,dry pinto bean; turkey; chicken; black-eyed pea; ground chicken
+chicken breast,True,True,0.6,0.4033333333333333,47,black bean; firm tofu; fava bean; refried bean; tempeh
+shrimp,True,True,0.2,0.15,187,crabmeat; clam; bay scallop; andouille sausage; chicken thigh
+tuna,False,True,0.2,0.18,85,hard-boiled egg; chicken; ground chicken; hardboiled egg; chicken meat
+salmon,False,True,0.2,0.24333333333333335,85,edamame; ground chicken; chicken breast half; hard-boiled egg; firm tofu
+milk,True,True,1.0,1.0,5,rice milk; soymilk; almond milk
+heavy cream,False,True,0.6666666666666666,1.0,5,almond milk; coconut milk; soymilk
+cream,True,True,0.6666666666666666,1.0,5,coconut milk; almond milk; coconut cream
+evaporated milk,True,True,0.6666666666666666,1.0,5,soymilk; rice milk; coconut milk
+buttermilk,True,True,0.6666666666666666,1.0,5,soymilk; rice milk; almond milk
+butter,True,True,0.6,0.6033333333333334,29,shortening; butter flavor crisco; crisco; margarine; oleo
+white rice,True,True,0.2,0.21666666666666667,160,egg noodle; corn tortilla; flour tortilla; chow mein noodle; corn
+rice,True,True,0.2,0.16666666666666666,160,egg noodle; thin spaghetti; cornstarch; spaghetti; corn
+peanut,True,True,0.3333333333333333,0.4666666666666667,34,cashew; sesame seed; sunflower seed
+tofu,True,True,0.3333333333333333,0.4633333333333333,33,chickpea; refried bean; chick-pea
+ground turkey,True,True,0.6,0.4266666666666667,47,black bean; kidney bean; red kidney bean; egg white; firm tofu
+chicken thigh,False,True,0.2,0.27666666666666667,47,black-eyed pea; red bean; yellow split pea; firm tofu; edamame
+ham,True,True,0.2,0.16666666666666666,85,turkey; hard-boiled egg; chicken; turkey breast; navy bean
+lamb chop,False,True,0.2,0.06666666666666667,193,pork sparerib; chicken piece; duck breast; pork butt; pork tenderloin
+pork,True,True,0.2,0.23666666666666666,85,chicken; ground chicken; tofu; chicken thigh; pinto bean
